@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Dashboard</title>
+
+<link rel="stylesheet" href="../css/adminf.css">
+
+</head>
+<body>
+
+<header class="topbar">
+  <div class="logo">Admin Dashboard</div>
+  <nav>
+    <a href="../index.html">View Shop</a>
+  </nav>
+</header>
+
+<section class="admin-container">
+
+<div class="card">
+
+<h2>Add New Product</h2>
+
+<form id="form" class="product-form">
+
+<input type="text" id="name" placeholder="Product Name" required>
+
+<input type="number" id="price" placeholder="Price" required>
+
+<input type="file" id="image" accept="image/*" required>
+
+<img id="preview">
+
+<select id="category" required>
+<option value="">Select Category</option>
+<option value="camera">Camera</option>
+<option value="computer">Computer</option>
+<option value="accessories">Accessories</option>
+</select>
+
+<button type="submit" class="btn-primary">Add Product</button>
+
+</form>
+
+</div>
+
+
+<div class="card">
+
+<h2>Product List</h2>
+
+<div id="list" class="product-list"></div>
+
+</div>
+
+</section>
+
+<script src="js/admin.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,181 @@
+body{
+font-family:Arial;
+margin:0;
+background:#f5f6fa;
+}
+
+/* header */
+
+.topbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#111;
+color:white;
+padding:15px 30px;
+}
+
+.topbar a{
+color:white;
+text-decoration:none;
+}
+
+/* layout */
+
+.admin-container{
+max-width:1000px;
+margin:auto;
+padding:30px;
+}
+
+.card{
+background:white;
+padding:25px;
+margin-bottom:25px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* form */
+
+.product-form{
+display:grid;
+gap:12px;
+}
+
+.product-form input,
+.product-form select{
+padding:10px;
+border:1px solid #ddd;
+border-radius:6px;
+}
+
+#preview{
+width:100px;
+border-radius:6px;
+}
+
+/* button */
+
+.btn-primary{
+background:#2ecc71;
+color:white;
+border:none;
+padding:12px;
+border-radius:6px;
+cursor:pointer;
+}
+
+.btn-primary:hover{
+background:#27ae60;
+}
+
+
+/*  */
+
+/* PRODUCT LIST */
+
+#list{
+display:flex;
+flex-direction:column;
+gap:15px;
+margin-top:20px;
+}
+
+.product-card{
+display:flex;
+align-items:center;
+justify-content:space-between;
+background:white;
+padding:15px;
+border-radius:12px;
+box-shadow:0 4px 12px rgba(0,0,0,0.08);
+transition:0.25s;
+}
+
+.product-card:hover{
+transform:translateY(-3px);
+box-shadow:0 8px 18px rgba(0,0,0,0.12);
+}
+
+/* LEFT IMAGE */
+
+.product-left img{
+width:80px;
+height:80px;
+object-fit:cover;
+border-radius:10px;
+}
+
+/* MIDDLE INFO */
+
+.product-middle{
+flex:1;
+padding-left:15px;
+}
+
+.product-middle h3{
+margin:0;
+font-size:18px;
+}
+
+.price{
+color:#0088cc;
+font-size:16px;
+margin:5px 0;
+font-weight:bold;
+}
+
+.category{
+font-size:13px;
+background:#eee;
+padding:4px 10px;
+border-radius:20px;
+}
+
+/* RIGHT BUTTONS */
+
+.product-right{
+display:flex;
+gap:10px;
+}
+
+.edit-btn{
+background:#f39c12;
+border:none;
+color:white;
+padding:8px 14px;
+border-radius:6px;
+cursor:pointer;
+}
+
+.edit-btn:hover{
+background:#d68910;
+}
+
+.delete-btn{
+background:#e74c3c;
+border:none;
+color:white;
+padding:8px 14px;
+border-radius:6px;
+cursor:pointer;
+}
+
+.delete-btn:hover{
+background:#c0392b;
+}
+@media(max-width:600px){
+
+.product-card{
+flex-direction:column;
+align-items:flex-start;
+gap:10px;
+}
+
+.product-right{
+width:100%;
+justify-content:flex-end;
+}
+
+}
