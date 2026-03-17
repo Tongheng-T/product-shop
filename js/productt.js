@@ -7,12 +7,12 @@ const computers = document.querySelector("#computer .products");
 const accessories = document.querySelector("#accessories .products");
 
 products.forEach(p => {
-
+const imgs = Array.isArray(p.image) ? p.image : [p.image];
 const html = `
 
 <div class="product">
 
-<img src="${p.image}">
+<img src="${imgs[0]}">
 
 <h3>${p.name}</h3>
 

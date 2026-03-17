@@ -213,3 +213,30 @@ text-align:center;
 width:100%;
 
 }
+.gallery{
+width:400px;
+}
+
+#mainImage{
+width:100%;
+border-radius:10px;
+}
+
+.thumbs{
+display:flex;
+gap:10px;
+margin-top:10px;
+}
+
+.thumbs img{
+width:70px;
+height:70px;
+object-fit:cover;
+cursor:pointer;
+border-radius:6px;
+border:2px solid transparent;
+}
+
+.thumbs img:hover{
+border-color:#0088cc;
+}

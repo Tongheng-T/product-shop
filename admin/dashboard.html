@@ -5,10 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Admin Dashboard</title>
 
-<link rel="stylesheet" href="../css/adminf.css">
+<link rel="stylesheet" href="../css/admin.css">
 
 </head>
 <body>
+
+
 
 <header class="topbar">
   <div class="logo">Admin Dashboard</div>
@@ -29,9 +31,11 @@
 
 <input type="number" id="price" placeholder="Price" required>
 
-<input type="file" id="image" accept="image/*" required>
+<input type="text" id="brand" placeholder="Brand">
 
-<img id="preview">
+<input type="text" id="warranty" placeholder="Warranty">
+
+<textarea id="description" placeholder="Description"></textarea>
 
 <select id="category" required>
 <option value="">Select Category</option>
@@ -40,7 +44,23 @@
 <option value="accessories">Accessories</option>
 </select>
 
-<button type="submit" class="btn-primary">Add Product</button>
+<div class="upload-box">
+
+
+<label class="upload-btn">
+Choose Images
+<input type="file" id="image" multiple hidden>
+</label>
+
+<p id="imgCount">0 images</p>
+
+<div id="preview" class="preview-grid"></div>
+
+</div>
+
+<button type="submit" class="btn-primary">
+Add Product
+</button>
 
 </form>
 
@@ -57,7 +77,57 @@
 
 </section>
 
-<script src="js/admin.js"></script>
+
+<div id="editModal" class="modal">
+
+<div class="modal-content">
+
+<h3>Edit Product</h3>
+
+<input id="editName" placeholder="Product Name">
+<input id="editPrice" type="number" placeholder="Price">
+<input id="editBrand" placeholder="Brand">
+<input id="editWarranty" placeholder="Warranty">
+
+<textarea id="editDescription" placeholder="Description"></textarea>
+
+<select id="editCategory">
+<option value="camera">Camera</option>
+<option value="computer">Computer</option>
+<option value="accessories">Accessories</option>
+</select>
+
+<input type="file" id="editImage" multiple>
+
+<div id="editPreview"></div>
+
+<div class="modal-buttons">
+<button onclick="saveEdit()">Save</button>
+<button onclick="closeEdit()">Cancel</button>
+</div>
+
+</div>
+
+</div>
+
+
+<div id="uploadUI" style="display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.4);justify-content:center;align-items:center;z-index:999;">
+
+<div style="background:white;padding:25px;border-radius:10px;width:280px;text-align:center;">
+
+<h3>Uploading...</h3>
+
+<div style="width:100%;height:8px;background:#eee;border-radius:20px;overflow:hidden;margin-top:10px;">
+<div id="progressFill" style="height:100%;width:0%;background:#0088cc;"></div>
+</div>
+
+<p id="progressText">0%</p>
+
+</div>
+
+</div>
+
 
 </body>
+<script src="js/adminl.js"></script>
 </html>

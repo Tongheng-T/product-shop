@@ -5,19 +5,53 @@ font-family:Arial;
 background:#f4f6f9;
 }
 
-header{
+.header{
 display:flex;
 justify-content:space-between;
 align-items:center;
-padding:15px 40px;
-background:#111;
+padding:10px 20px;
+background:#0f172a;
 color:white;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:12px;
+font-size:20px;
+font-weight:bold;
+}
+
+.logo img{
+width:65px;
+object-fit:contain;
 }
 
 nav a{
 color:white;
-margin-left:20px;
 text-decoration:none;
+margin-left:20px;
+}
+
+/* Mobile */
+@media (max-width:768px){
+
+nav{
+display:none;
+}
+
+.logo span{
+font-size:16px;
+}
+
+.logo img{
+width:45px;
+}
+
+}
+
+nav a:hover{
+color:#38bdf8;
 }
 
 .hero{
@@ -198,6 +232,13 @@ grid-template-columns:repeat(2,1fr);
 
 .products{
 grid-template-columns:1fr;
+}
+
+}
+@media (max-width: 768px){
+
+nav{
+display:none;
 }
 
 }
